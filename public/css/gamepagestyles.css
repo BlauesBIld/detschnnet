@@ -169,6 +169,15 @@ section h2 {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
+.gameplay-video iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    min-height: 200px;
+    border: 0;
+    border-radius: 8px;
+}
+
 /* Footer */
 footer {
     background-color: #1F1F1F;
